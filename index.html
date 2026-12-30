@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changelog Archiver — Privacy Policy</title>
+<meta name="description" content="Privacy policy for the Changelog Archiver Discord bot: what it reads, where the archive is stored, and how to request deletion.">
+<link rel="canonical" href="https://unlimited-fun-ship-it.github.io/changelog-archiver-privacy/">
+<style>
+  :root {
+    --bg: #10151d;
+    --panel: #171e29;
+    --panel-2: #1d2634;
+    --text: #e8edf5;
+    --muted: #a6b2c4;
+    --line: #2c384b;
+    --accent: #8fc7ff;
+    --accent-ink: #07111c;
+    --warn: #ffd166;
+    --radius: 16px;
+    --max: 920px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1100px 500px at 85% -10%, rgba(92, 148, 220, .18), transparent 60%),
+      radial-gradient(800px 400px at -5% 10%, rgba(143, 199, 255, .10), transparent 55%),
+      var(--bg);
+    color: var(--text);
+    font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: #c6e3ff; }
+  .wrap { width: min(calc(100% - 40px), var(--max)); margin: 0 auto; }
+  header { padding: 56px 0 26px; }
+  .brand { display: inline-flex; align-items: center; gap: 11px; color: var(--muted); font-size: .82rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+  .mark {
+    display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px;
+    background: linear-gradient(145deg, #a9d6ff, #5f9fdc); color: #07111c; font-size: .82rem; font-weight: 900;
+    letter-spacing: -.04em; box-shadow: 0 8px 24px rgba(95, 159, 220, .25);
+  }
+  h1 { margin: 22px 0 10px; font-size: clamp(2.2rem, 7vw, 3.8rem); line-height: 1.02; letter-spacing: -.045em; font-weight: 780; }
+  .lede { max-width: 700px; margin: 0; color: var(--muted); font-size: clamp(1rem, 2.5vw, 1.16rem); }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 24px; color: var(--muted); font-size: .9rem; }
+  .meta strong { color: var(--text); font-weight: 600; }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #53657e; align-self: center; }
+  .topline { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 26px; }
+  .pill { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: rgba(23, 30, 41, .72); border-radius: 999px; padding: 7px 13px; color: var(--muted); font-size: .82rem; }
+  .pill b { color: var(--text); font-weight: 600; }
+
+  .summary {
+    margin: 26px 0 34px; padding: 24px 26px; border: 1px solid var(--line); border-radius: var(--radius);
+    background: linear-gradient(180deg, rgba(29, 38, 52, .9), rgba(20, 27, 38, .9));
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .18);
+  }
+  .summary h2 { margin: 0 0 14px; font-size: 1.08rem; letter-spacing: -.01em; }
+  .summary ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 26px; margin: 0; padding: 0; list-style: none; }
+  .summary li { position: relative; padding-left: 23px; color: #d4ddeb; font-size: .94rem; }
+  .summary li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 8px; height: 8px; border-radius: 50%; background: #8fc7ff; box-shadow: 0 0 0 4px rgba(143, 199, 255, .12); }
+
+  main { padding-bottom: 70px; }
+  .layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 34px; align-items: start; }
+  nav.toc { position: sticky; top: 22px; padding: 18px 16px; border: 1px solid var(--line); border-radius: 14px; background: rgba(16, 21, 29, .72); backdrop-filter: blur(8px); }
+  nav.toc p { margin: 0 0 9px; color: var(--muted); font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+  nav.toc a { display: block; padding: 4px 0; color: #b8c5d7; font-size: .84rem; text-decoration: none; border-left: 2px solid transparent; padding-left: 9px; }
+  nav.toc a:hover { color: var(--text); border-left-color: var(--accent); }
+
+  article section { padding: 0 0 28px; margin-bottom: 28px; border-bottom: 1px solid rgba(44, 56, 75, .75); }
+  article section:last-child { border-bottom: 0; margin-bottom: 0; }
+  h2 { margin: 0 0 10px; font-size: clamp(1.35rem, 3.3vw, 1.72rem); line-height: 1.18; letter-spacing: -.025em; }
+  h3 { margin: 22px 0 7px; font-size: 1.02rem; letter-spacing: -.01em; }
+  p { margin: 0 0 12px; color: #d2dce9; }
+  p:last-child { margin-bottom: 0; }
+  ul, ol { margin: 0 0 12px; padding-left: 1.25em; color: #d2dce9; }
+  li { margin: 5px 0; }
+  li::marker { color: #7fb4e8; }
+  strong { color: #f2f6fb; font-weight: 650; }
+  code { font: .88em/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: #c8e3ff; background: rgba(143, 199, 255, .09); padding: 2px 5px; border-radius: 5px; }
+  .note { margin: 16px 0; padding: 14px 16px; border-left: 3px solid var(--warn); border-radius: 0 10px 10px 0; background: rgba(255, 209, 102, .07); color: #e9dfc2; font-size: .93rem; }
+  .data-table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: .92rem; }
+  .data-table th, .data-table td { text-align: left; vertical-align: top; padding: 10px 12px; border: 1px solid var(--line); }
+  .data-table th { color: #f0f6ff; background: rgba(143, 199, 255, .07); font-weight: 600; }
+  .data-table td { color: #d2dce9; }
+  .contact-card { margin-top: 14px; padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
+  .contact-card a.email { display: inline-block; font-size: 1.08rem; font-weight: 650; margin: 2px 0 8px; overflow-wrap: anywhere; }
+  footer { padding: 26px 0 44px; color: var(--muted); font-size: .85rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: space-between; align-items: center; border-top: 1px solid var(--line); padding-top: 20px; }
+  footer a { color: #c1d6ee; }
+  .skip { position: absolute; left: -9999px; top: 0; background: var(--accent); color: var(--accent-ink); padding: 10px 14px; border-radius: 0 0 8px 0; font-weight: 700; }
+  .skip:focus { left: 0; z-index: 10; }
+  @media (max-width: 860px) {
+    .layout { grid-template-columns: 1fr; }
+    nav.toc { position: static; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+    nav.toc p { width: 100%; }
+    nav.toc a { border-left: 0; padding: 3px 0; }
+    .summary ul { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 620px) {
+    .wrap { width: min(calc(100% - 28px), var(--max)); }
+    header { padding-top: 34px; }
+    .summary { padding: 18px; }
+    .data-table, .data-table thead, .data-table tbody, .data-table tr, .data-table th, .data-table td { display: block; }
+    .data-table thead { display: none; }
+    .data-table tr { border: 1px solid var(--line); margin-bottom: 10px; }
+    .data-table td { border: 0; padding: 8px 11px; }
+    .data-table td:first-child { background: rgba(143, 199, 255, .06); font-weight: 600; }
+  }
+  @media print {
+    body { background: #fff; color: #111; }
+    nav.toc, .topline, footer { display: none; }
+    .layout { display: block; }
+    .wrap { width: 100%; }
+    .summary, .contact-card, .note { background: #fff; border-color: #ccc; box-shadow: none; }
+    p, li, td { color: #111; }
+    h1, h2, h3, strong { color: #000; }
+    a { color: #0645ad; }
+    .brand .mark { box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="mark" aria-hidden="true">CA</span> Changelog Archiver</div>
+    <h1>Privacy Policy</h1>
+    <p class="lede">A plain-language account of what the bot reads, where the archive lives, and how to have your messages removed.</p>
+    <div class="meta">
+      <span><strong>Effective:</strong> <time datetime="2026-12-31">31 December 2026</time></span>
+      <span class="dot" aria-hidden="true"></span>
+      <span><strong>Last updated:</strong> <time datetime="2026-12-31">31 December 2026</time></span>
+    </div>
+    <div class="topline">
+      <span class="pill"><b>Application</b> Changelog Archiver <span aria-hidden="true">·</span> Discord</span>
+      <span class="pill"><b>Operator</b> Warrior Queen modding</span>
+      <span class="pill"><b>Status</b> Non-commercial community tool</span>
+    </div>
+  </header>
+
+  <div class="summary" aria-labelledby="summary-heading">
+    <h2 id="summary-heading">At a glance</h2>
+    <ul>
+      <li>It reads one designated <code>#changelog</code> channel in the REX/M2EX Discord server.</li>
+      <li>It saves weekly JSON snapshots locally and posts a copy to the server’s <code>#docs</code> channel.</li>
+      <li>It does not send direct messages, read other channels, or use member-list or presence data.</li>
+      <li>It has no advertising, analytics, profiling or AI-training features.</li>
+      <li>The archive is kept long-term, with no automatic expiry, to preserve community history.</li>
+      <li>You can ask for your messages to be removed; email us at any time.</li>
+    </ul>
+  </div>
+
+  <main id="main">
+    <div class="layout">
+      <nav class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <a href="#about">About this policy</a>
+        <a href="#how">What the bot does</a>
+        <a href="#data">Data it handles</a>
+        <a href="#why">Why we use it</a>
+        <a href="#sharing">Storage and sharing</a>
+        <a href="#retention">Retention</a>
+        <a href="#deletion">Deletion and opt-out</a>
+        <a href="#rights">Your rights</a>
+        <a href="#children">Children</a>
+        <a href="#changes">Changes</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <article>
+        <section id="about">
+          <h2>About this policy</h2>
+          <p>Changelog Archiver (the “App”) is a small, non-commercial Discord bot that preserves the changelog of the REX/M2EX Total War modding community. It is operated by <strong>Warrior Queen modding</strong> (<a href="https://github.com/unlimited-fun-ship-it" rel="noopener noreferrer">GitHub: unlimited-fun-ship-it</a>), not by Discord. This policy applies to the Changelog Archiver application (Application ID <code>1556829846351515648</code>), the JSON archives it creates, and the copies it posts to Discord.</p>
+          <p>The App is installed in the REX/M2EX Discord server with the permission of that server’s owner and administration. It is also present in a small companion community server, but it is only configured to read and archive one designated <code>#changelog</code> channel in REX/M2EX.</p>
+          <p>Discord itself is a separate service with its own privacy policy and terms. This policy does not cover Discord’s handling of the original messages, the posted archive files, or any other data Discord holds.</p>
+        </section>
+
+        <section id="how">
+          <h2>What the bot does</h2>
+          <p>The server’s staff and contributors post patch notes and project updates in <code>#changelog</code>, a channel readable by the server’s members. The App preserves that channel as a structured archive so older entries remain available after they scroll out of easy reach, are edited, or are deleted.</p>
+          <ul>
+            <li><strong>Weekly run.</strong> On a weekly schedule, with catch-up after downtime, the App reads the current history of the designated <code>#changelog</code> channel and writes a JSON snapshot. It stores the snapshot locally and posts the file, with a short summary line, to the same server’s <code>#docs</code> channel.</li>
+            <li><strong>On-demand run.</strong> Server members can use the <code>/post_changelog</code> slash command to request a fresh snapshot. The command only runs in designated bot-command or documentation channels, has a cooldown and daily limit, and replies privately (ephemerally) to the person who used it.</li>
+          </ul>
+          <p>The App does not moderate, edit or delete messages in <code>#changelog</code>. It has no direct-message, voice, presence, member-management or reaction features. It does not generate a public website from the archive; the posted files are JSON attachments in <code>#docs</code>.</p>
+          <p>Each snapshot is cumulative. As a result, a message can appear in several weekly files, and an edited or deleted message may remain visible in an older snapshot. This is the core archival purpose and also why the retention section below matters.</p>
+        </section>
+
+        <section id="data">
+          <h2>Data it handles</h2>
+          <h3>Archived messages</h3>
+          <p>For each message in the designated <code>#changelog</code> channel, the App records:</p>
+          <table class="data-table">
+            <thead><tr><th scope="col">Category</th><th scope="col">What is recorded</th></tr></thead>
+            <tbody>
+              <tr><td>Message content</td><td>The text of the message. Where a message has no text, the exporter may record a short derived description (for example, an attachment/embed placeholder, sticker name, poll text or Discord system-event description).</td></tr>
+              <tr><td>Author</td><td>Discord username and numeric user ID. Display names and nicknames are not stored.</td></tr>
+              <tr><td>Identifiers and time</td><td>Message ID, channel ID, and timestamp. Reply and forward references may also be included, along with forward origin IDs, channel names and timestamps.</td></tr>
+              <tr><td>Attachments and other media metadata</td><td>Attachment filenames, attachment type markers (image, video, audio, file or voice), a flag indicating whether a message contains media, and sticker names. The contents of attachments, images, videos, voice messages and embeds are <strong>not</strong> downloaded or stored.</td></tr>
+              <tr><td>Polls and system events</td><td>For a poll, the question and answer labels. For a Discord system message, its event type and label (and a title where Discord provides one).</td></tr>
+            </tbody>
+          </table>
+          <p>The App does not read direct messages, other channels, member lists, presence/online status, voice channels, reaction lists, or user profiles. It does not receive your Discord email address, IP address or password.</p>
+
+          <h3>Slash-command use</h3>
+          <p>When someone uses <code>/post_changelog</code>, the App writes an operational log entry containing the invoking Discord username and user ID, the channel ID, and the time. This is used to run the command, enforce its cooldowns and limits, and troubleshoot failures. It is not used for profiling or advertising. The command’s reply is ephemeral and is not published.</p>
+
+          <h3>General server information</h3>
+          <p>Like any Discord bot, the App can see basic identifiers and names of the servers and channels it is connected to, as needed to operate. It does not use that information to build member profiles.</p>
+
+          <h3>Messages you send us</h3>
+          <p>If you contact us by email, we receive your email address and whatever you choose to include in your message. We use it only to handle your request and keep the correspondence as long as needed to do so and to demonstrate compliance.</p>
+
+          <div class="note">The archive captures what is posted in <code>#changelog</code>, which is readable by the server’s members. Do not post passwords, private contact details, identity documents, financial information or other sensitive data in that channel. The archive may preserve such a message even after it is deleted from Discord.</div>
+        </section>
+
+        <section id="why">
+          <h2>Why we use it</h2>
+          <p>The App is used only to preserve and document the community changelog. Specifically:</p>
+          <ul>
+            <li>to create the local JSON archive and the copies posted to <code>#docs</code>;</li>
+            <li>to keep older entries available to the community after Discord messages scroll away, are edited or are deleted;</li>
+            <li>to respond to <code>/post_changelog</code> and run the weekly job;</li>
+            <li>to maintain operational logs and prevent abuse of the command;</li>
+            <li>to respond to requests about the archive, including deletion requests.</li>
+          </ul>
+          <p>We process the archived information on the basis of our legitimate interest in maintaining a durable community record and documentation, with the permission of the server’s owner and administration. The original messages are already visible to the server’s members in <code>#changelog</code>; the archive preserves them for the same community. Where we handle a rights request, we process the information needed to comply with our legal obligations.</p>
+          <p>We do not use message content for advertising, profiling, moderation, eligibility or eligibility-related decisions, or any unrelated purpose. We do not sell it. We do not use it to train machine-learning or AI models, and the App does not send it to an AI provider.</p>
+        </section>
+
+        <section id="sharing">
+          <h2>Storage, security and sharing</h2>
+          <h3>Where the archive lives</h3>
+          <p>The local archive is stored as JSON files on the operator’s personal computer. Those files are inside an encrypted home directory (eCryptfs, using AES), with access restricted to the operator’s local user account. The archive is not served from a public website and is not uploaded by the bot to a cloud storage, analytics or AI service. The bot’s Discord token is kept in a private local credentials file; it is not part of the archive.</p>
+          <p>The copies posted to Discord are stored by Discord and are subject to Discord’s own privacy and security practices. The bot posts archive files only to the server’s <code>#docs</code> channel. At the date of this policy, <code>#docs</code> is restricted to a smaller set of server members than <code>#changelog</code> (the source channel is readable by the server’s members). Anyone who can view <code>#docs</code> can read and download the posted JSON files.</p>
+
+          <h3>Who can see it</h3>
+          <ul>
+            <li><strong>The operator.</strong> The local archive and command logs are accessible to the operator’s local user account.</li>
+            <li><strong>Server members with access to <code>#docs</code>.</strong> They can view and download the JSON files the bot posts there. This is the same server where the original messages appear.</li>
+            <li><strong>Discord.</strong> Discord necessarily processes messages and posted files as the platform hosting them.</li>
+          </ul>
+          <p>We do not sell, rent, trade or otherwise share the archive with advertisers, data brokers or other third parties. We do not share it for cross-context behavioral advertising. We may disclose information if we are legally required to do so, or where necessary to protect the rights or safety of the community or the public. We do not share the local archive with anyone else. Copies that another member has already downloaded or saved from Discord are outside our control.</p>
+          <div class="note">The archive is stored locally in Australia. The copies posted to Discord are handled by Discord, which operates internationally; Discord’s privacy policy explains its data locations and safeguards.</div>
+        </section>
+
+        <section id="retention">
+          <h2>Retention</h2>
+          <p>We keep the local weekly snapshots long-term, with no automatic expiry, because the purpose of the archive is to preserve history that Discord does not keep available indefinitely. Older snapshots are not pruned. Because each snapshot is cumulative, a message may appear in several weekly files.</p>
+          <p>Archive files posted to <code>#docs</code> remain there until they are deleted by us or by the server’s staff. Operational logs are kept only as long as needed for troubleshooting and command abuse prevention; they are not used for any other purpose.</p>
+          <p>If you make a deletion request, we remove matching records from the local snapshots and delete or replace the archive posts we control that contain them. We may keep a record of the request and a minimal suppression list (your Discord user ID or specific message IDs) so that future weekly exports do not re-add the content. We may also retain information if the law requires it.</p>
+        </section>
+
+        <section id="deletion">
+          <h2>Deletion, exclusion and opt-out</h2>
+          <p><strong>There is no automatic per-user opt-out.</strong> The archive captures the designated channel as a whole, and the bot cannot reliably decide which messages should be left out without breaking the archive. If you do not want a message archived, do not post it in <code>#changelog</code>, or use the deletion process below.</p>
+          <p>To request deletion or exclusion, email <a href="mailto:warriorqueenmodding@gmail.com">warriorqueenmodding@gmail.com</a> with the subject <strong>“Changelog Archiver deletion request”</strong>. Please include your Discord username and user ID and enough detail to find the content: message links, dates, approximate text, or the message IDs. You do not need to send identity documents or passwords. We may ask for enough information to confirm that you control the Discord account concerned, but we will not require government ID.</p>
+          <p>We will respond within 30 days. Where the request is valid, we will:</p>
+          <ol>
+            <li>remove the requested messages from the local weekly snapshot files;</li>
+            <li>delete or replace the archive posts in <code>#docs</code> that we control and that contain them;</li>
+            <li>add your Discord user ID (or the specific message IDs) to the exclusion list so future weekly exports skip the content; and</li>
+            <li>confirm what we did and what, if anything, we could not remove.</li>
+          </ol>
+          <p>Removing data from the archive does not delete the original message from Discord. If the original message remains in <code>#changelog</code>, the exclusion list is what stops it being archived again. We cannot remove copies that other server members have already downloaded, copies held by Discord in backups, or content that a moderator or another member has reposted elsewhere. Deleting the original message or editing it is the way to change what is visible in Discord.</p>
+        </section>
+
+        <section id="rights">
+          <h2>Your rights</h2>
+          <p>Depending on where you live, you may have rights to access, correct, delete, restrict or object to the processing of your personal information, and to receive a copy of it. This includes, where the GDPR or UK GDPR applies, the right to lodge a complaint with your local data-protection supervisory authority. You can exercise these rights by emailing us at the address above. We will respond within 30 days; we may need to verify your request.</p>
+          <p>We do not sell personal information or share it for cross-context behavioral advertising. If you are a California resident, you have the right to know, delete, correct and opt out of sale or sharing; we do not sell or share for those purposes. We will not discriminate against you for exercising your privacy rights.</p>
+          <p>If you are in Australia, you may also contact the Office of the Australian Information Commissioner after raising the matter with us.</p>
+          <p>Note that the original messages in <code>#changelog</code> are controlled by Discord and by the server’s moderators. We cannot delete or edit them for you; we can only act on the archive copies we control.</p>
+        </section>
+
+        <section id="children">
+          <h2>Children</h2>
+          <p>The App is not directed to anyone under 13 (or the minimum age required to use Discord in their country), and we do not knowingly process their personal information outside the ordinary operation of the server. Discord’s own age requirements apply to the server. If you believe a child’s information is in the archive, email us and we will remove it.</p>
+        </section>
+
+        <section id="changes">
+          <h2>Changes to this policy</h2>
+          <p>We may update this policy to reflect changes in the bot, the archive or the law. The effective date at the top will change, and we will post a notice in <code>#docs</code> or otherwise notify the server administration before a material change. Continued operation of the bot after an update means the updated policy applies.</p>
+        </section>
+
+        <section id="contact">
+          <h2>Contact</h2>
+          <p>For privacy questions, access or deletion requests, or anything else about this policy:</p>
+          <div class="contact-card">
+            <div><strong>Operator:</strong> Warrior Queen modding (<a href="https://github.com/unlimited-fun-ship-it" rel="noopener noreferrer">github.com/unlimited-fun-ship-it</a>)</div>
+            <a class="email" href="mailto:warriorqueenmodding@gmail.com">warriorqueenmodding@gmail.com</a>
+            <div><strong>App:</strong> Changelog Archiver (<code>1556829846351515648</code>)</div>
+          </div>
+          <p style="margin-top:14px"><a href="#main">Back to top ↑</a></p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Changelog Archiver — Privacy Policy · Effective 31 December 2026</span>
+      <span><a href="evidence/">Review evidence</a></span>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
