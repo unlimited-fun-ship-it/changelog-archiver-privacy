@@ -19,7 +19,7 @@ A plain-language account of what the bot reads, where the archive lives, and how
 
 Changelog Archiver (the “App”) is a small, non-commercial Discord bot that preserves the changelog of the REX/M2EX Total War modding community. It is operated by **Warrior Queen modding** ([GitHub: unlimited-fun-ship-it](https://github.com/unlimited-fun-ship-it)), not by Discord. This policy applies to the Changelog Archiver application (Application ID `1556829846351515648`), the JSON archives it creates, and the copies it posts to Discord.
 
-The App is installed in the REX/M2EX Discord server with the permission of that server’s owner and administration. It is also present in a small companion community server, but it is only configured to read and archive one designated `#changelog` channel in REX/M2EX.
+The App is installed in the REX/M2EX Discord server with the permission of that server’s owner. It is also present in a small companion community server, but it is only configured to read and archive one designated `#changelog` channel in REX/M2EX.
 
 Discord itself is a separate service with its own privacy policy and terms. This policy does not cover Discord’s handling of the original messages, the posted archive files, or any other data Discord holds.
 
@@ -74,7 +74,7 @@ The App is used only to preserve and document the community changelog. Specifica
   * to maintain operational logs and prevent abuse of the command;
   * to respond to requests about the archive, including deletion requests.
 
-We process the archived information on the basis of our legitimate interest in maintaining a durable community record and documentation, with the permission of the server’s owner and administration. The original messages are already visible to the server’s members in `#changelog`; the archive preserves them for the same community. Where we handle a rights request, we process the information needed to comply with our legal obligations.
+We process the archived information on the basis of our legitimate interest in maintaining a durable community record and documentation, with the permission of the server’s owner. The original messages are already visible to the server’s members in `#changelog`; the archive preserves them for the same community. Where we handle a rights request, we process the information needed to comply with our legal obligations.
 
 We do not use message content for advertising, profiling, moderation, eligibility decisions, or any unrelated purpose. We do not sell it. We do not use it to train machine-learning or AI models, and the App does not send it to an AI provider.
 
