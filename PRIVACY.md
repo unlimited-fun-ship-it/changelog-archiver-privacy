@@ -17,9 +17,9 @@ A plain-language account of what the bot reads, where the archive lives, and how
 
 ## About this policy
 
-Changelog Archiver (the “App”) is a small, non-commercial Discord bot that preserves the changelog of the REX/M2EX Total War modding community. It is operated by **Warrior Queen modding** ([GitHub: unlimited-fun-ship-it](https://github.com/unlimited-fun-ship-it)), not by Discord. This policy applies to the Changelog Archiver application (Application ID `1556829846351515648`), the JSON archives it creates, and the copies it posts to Discord.
+Changelog Archiver (the “App”) is a small, private, non-commercial Discord bot that preserves the changelog of the REX/M2EX Total War modding community. It is operated by **Warrior Queen modding** ([GitHub: unlimited-fun-ship-it](https://github.com/unlimited-fun-ship-it)), not by Discord. This policy applies to the Changelog Archiver application (Application ID `1556829846351515648`), the JSON archives it creates, and the copies it posts to Discord.
 
-The App is installed in the REX/M2EX Discord server with the permission of that server’s owner. It is also present in a small companion community server, but it is only configured to read and archive one designated `#changelog` channel in REX/M2EX.
+The App is installed in the REX/M2EX Discord server with the permission of that server’s owner. It is also present in the operator’s own server, where it has no commands and does not read messages. It is only configured to read and archive one designated `#changelog` channel in REX/M2EX.
 
 Discord itself is a separate service with its own privacy policy and terms. This policy does not cover Discord’s handling of the original messages, the posted archive files, or any other data Discord holds.
 

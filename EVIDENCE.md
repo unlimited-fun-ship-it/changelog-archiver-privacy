@@ -46,6 +46,6 @@ Slash commands can trigger an export, but they cannot provide the text of the hi
 
 ## 4. Where it runs and how the data is kept
 
-The app is installed in REX/M2EX with the permission of the server owner. Its weekly job stores JSON snapshots locally on the operator’s encrypted personal computer and posts copies to the access-controlled `#docs` channel. The archive is not public on the internet and is not sent to an AI or analytics service.
+The app is installed in REX/M2EX with the permission of the server owner. It is also present in the operator’s own server, where it has no commands and does not read or post messages. Its weekly job stores JSON snapshots locally on the operator’s encrypted personal computer and posts copies to the access-controlled `#docs` channel. The archive is not public on the internet and is not sent to an AI or analytics service.
 
 Read the public privacy policy: [PRIVACY.md](PRIVACY.md).
